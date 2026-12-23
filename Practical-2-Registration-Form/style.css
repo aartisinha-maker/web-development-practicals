@@ -1,0 +1,208 @@
+/* Practical 2: Student Registration Form Styles */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #eef2f7;
+    color: #1e293b;
+    line-height: 1.6;
+    padding: 32px 16px;
+}
+
+.container {
+    max-width: 860px;
+    margin: 0 auto;
+}
+
+.page-header {
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+.page-header h1 {
+    font-size: 2rem;
+    color: #0f172a;
+    margin-bottom: 6px;
+}
+
+.page-header p {
+    color: #475569;
+}
+
+.card {
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 28px;
+    margin-bottom: 28px;
+    box-shadow: 0 6px 20px rgba(15, 23, 42, 0.08);
+    border: 1px solid #e2e8f0;
+}
+
+.card h2 {
+    font-size: 1.35rem;
+    color: #0f766e;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #ccfbf1;
+    padding-bottom: 8px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+    margin-bottom: 18px;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-grid .form-group {
+    margin-bottom: 0;
+}
+
+label,
+legend {
+    display: block;
+    font-weight: 600;
+    font-size: 0.94rem;
+    margin-bottom: 6px;
+    color: #334155;
+}
+
+.required {
+    color: #dc2626;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="date"],
+select {
+    width: 100%;
+    padding: 11px 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    color: #0f172a;
+    background-color: #f8fafc;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+input:focus,
+select:focus {
+    outline: none;
+    border-color: #0f766e;
+    background-color: #ffffff;
+    box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.15);
+}
+
+.radio-fieldset {
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 12px 16px;
+    background-color: #f8fafc;
+}
+
+.radio-fieldset legend {
+    padding: 0 6px;
+    margin-bottom: 4px;
+}
+
+.radio-group {
+    display: flex;
+    gap: 24px;
+    flex-wrap: wrap;
+}
+
+.radio-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 500;
+    margin-bottom: 0;
+    cursor: pointer;
+}
+
+.feedback {
+    min-height: 22px;
+    margin-bottom: 14px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    border-radius: 8px;
+}
+
+.feedback.error {
+    color: #b91c1c;
+    background-color: #fee2e2;
+    border: 1px solid #fecaca;
+    padding: 10px 14px;
+}
+
+.feedback.success {
+    color: #047857;
+    background-color: #d1fae5;
+    border: 1px solid #a7f3d0;
+    padding: 10px 14px;
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 13px;
+    background-color: #0f766e;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.submit-btn:hover {
+    background-color: #0d5e57;
+}
+
+.table-responsive {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+th,
+td {
+    padding: 12px 16px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+th {
+    background-color: #0f766e;
+    color: #ffffff;
+    font-weight: 600;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f8fafc;
+}
+
+tbody tr:hover {
+    background-color: #f0fdfa;
+}
+
+@media (max-width: 640px) {
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .card {
+        padding: 20px;
+    }
+}

@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aarti | Data Science Student &amp; Developer Portfolio</title>
+
+    <!-- Google Font: Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Fixed Navigation Bar -->
+    <header class="navbar">
+        <div class="container nav-inner">
+            <a href="#home" class="brand">Aarti<span class="dot">.</span></a>
+
+            <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Toggle Navigation" aria-expanded="false">
+                &#9776;
+            </button>
+
+            <nav class="nav-menu" id="nav-menu" aria-label="Portfolio Navigation">
+                <ul class="nav-links">
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="#about" class="nav-link">About Me</a></li>
+                    <li><a href="#education" class="nav-link">Education</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- 1. Home Section -->
+        <section id="home" class="home-section">
+            <div class="container home-grid">
+                <div class="home-content">
+                    <span class="badge">Data Science Portfolio</span>
+                    <h1 class="hero-title">Hi, I'm <span class="neon">Aarti</span></h1>
+                    <p class="hero-subtitle">
+                        Data Science Student &amp; Aspiring Developer passionate about transforming data into intelligent solutions and crafting sleek web experiences.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn btn-primary">View My Projects</a>
+                        <button type="button" id="greeting-btn" class="btn btn-outline">Show Greeting</button>
+                    </div>
+
+                    <!-- Interactive JS Personalized Message -->
+                    <p id="greeting-output" class="greeting-output" aria-live="polite"></p>
+                </div>
+
+                <div class="home-photo-wrap">
+                    <div class="photo-frame">
+                        <img src="assets/profile.jpg" alt="Portrait of Aarti" class="profile-photo">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. About Me Section -->
+        <section id="about" class="section surface">
+            <div class="container">
+                <div class="section-header">
+                    <span class="badge">Introduction</span>
+                    <h2>About <span class="neon">Me</span></h2>
+                </div>
+                <div class="about-card">
+                    <p>
+                        I am <strong>Aarti</strong>, a dedicated Data Science student with strong interests in <strong>programming</strong>, <strong>web development</strong>, <strong>machine learning</strong>, and <strong>artificial intelligence</strong>. I enjoy analyzing real-world datasets, building predictive models in Python, and developing clean, responsive web applications.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Education Section -->
+        <section id="education" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="badge">Academic Journey</span>
+                    <h2>My <span class="neon">Education</span></h2>
+                </div>
+
+                <div class="timeline">
+                    <article class="timeline-item">
+                        <span class="timeline-year">2024 – Present</span>
+                        <h3>Bachelor's Degree in Data Science</h3>
+                        <p class="institution">[Your University / College Name]</p>
+                        <p>Focused on Data Science, Machine Learning, Python Programming, Statistics, and Web Technologies.</p>
+                    </article>
+
+                    <article class="timeline-item">
+                        <span class="timeline-year">2022 – 2024</span>
+                        <h3>Senior Secondary Education (Class XII)</h3>
+                        <p class="institution">[Your Higher Secondary School Name]</p>
+                        <p>Completed higher secondary studies with Mathematics and Computer Science.</p>
+                    </article>
+
+                    <article class="timeline-item">
+                        <span class="timeline-year">2020 – 2022</span>
+                        <h3>Secondary Education (Class X)</h3>
+                        <p class="institution">[Your High School Name]</p>
+                        <p>Built a strong academic foundation in Science, Mathematics, and Problem Solving.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Skills Section -->
+        <section id="skills" class="section surface">
+            <div class="container">
+                <div class="section-header">
+                    <span class="badge">Capabilities</span>
+                    <h2>Technical <span class="neon">Skills</span></h2>
+                </div>
+
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <div class="skill-badge">&lt;/&gt;</div>
+                        <h3>HTML</h3>
+                        <p>Semantic HTML5 structure and accessible markup</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-badge">#</div>
+                        <h3>CSS</h3>
+                        <p>Modern CSS3 layouts, Flexbox, Grid, and animations</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-badge">JS</div>
+                        <h3>JavaScript</h3>
+                        <p>DOM manipulation, form validation, and interactive logic</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-badge">Py</div>
+                        <h3>Python</h3>
+                        <p>Data analysis, automation, and ML model scripting</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-badge">DS</div>
+                        <h3>Data Science</h3>
+                        <p>Data cleaning, exploratory analysis, and visualization</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-badge">ML</div>
+                        <h3>Machine Learning</h3>
+                        <p>Predictive modeling, NLP, and classification pipelines</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Projects Section -->
+        <section id="projects" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="badge">Portfolio Work</span>
+                    <h2>Featured <span class="neon">Projects</span></h2>
+                </div>
+
+                <div class="projects-grid">
+                    <article class="project-card">
+                        <span class="project-index">01</span>
+                        <h3>AI-Powered Resume Screening System</h3>
+                        <p>
+                            A machine learning application that analyzes resumes and matches candidate skills against job descriptions using TF-IDF and cosine similarity.
+                        </p>
+                        <div class="tags">
+                            <span>Python</span>
+                            <span>NLP</span>
+                            <span>TF-IDF</span>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <span class="project-index">02</span>
+                        <h3>E-Commerce Grocery Management System</h3>
+                        <p>
+                            A responsive online grocery shopping platform featuring product management, inventory tracking, and Firebase integration.
+                        </p>
+                        <div class="tags">
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>JavaScript</span>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <span class="project-index">03</span>
+                        <h3>Student Performance Prediction System</h3>
+                        <p>
+                            A data science project that analyzes academic metrics and predicts student performance outcomes using machine learning algorithms.
+                        </p>
+                        <div class="tags">
+                            <span>Data Science</span>
+                            <span>Machine Learning</span>
+                            <span>Python</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Contact Section -->
+        <section id="contact" class="section surface">
+            <div class="container">
+                <div class="section-header">
+                    <span class="badge">Get In Touch</span>
+                    <h2>Contact <span class="neon">Me</span></h2>
+                </div>
+
+                <form id="contact-form" class="contact-form" novalidate>
+                    <div class="form-group">
+                        <label for="contact-name">Name</label>
+                        <input type="text" id="contact-name" name="name" placeholder="Your full name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contact-email">Email</label>
+                        <input type="email" id="contact-email" name="email" placeholder="your.email@example.com" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contact-message">Message</label>
+                        <textarea id="contact-message" name="message" rows="4" placeholder="Write your message here..." required></textarea>
+                    </div>
+
+                    <div id="contact-feedback" class="contact-feedback" role="alert" aria-live="polite"></div>
+
+                    <button type="submit" class="btn btn-primary submit-btn">Send Message</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 <span class="neon">Aarti</span>. Data Science Student &amp; Aspiring Developer.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

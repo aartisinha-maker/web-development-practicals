@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <header class="page-header">
+            <h1>Student Registration Portal</h1>
+            <p>Complete the form below to register for an academic course.</p>
+        </header>
+
+        <!-- Registration Form Card -->
+        <section class="card" aria-labelledby="form-heading">
+            <h2 id="form-heading">Registration Form</h2>
+
+            <form id="registration-form" novalidate>
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="full-name">Full Name <span class="required">*</span></label>
+                        <input type="text" id="full-name" name="fullName" placeholder="Enter full name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address <span class="required">*</span></label>
+                        <input type="email" id="email" name="email" placeholder="student@example.com" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone Number <span class="required">*</span></label>
+                        <input type="tel" id="phone" name="phone" placeholder="10-digit mobile number" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="dob">Date of Birth <span class="required">*</span></label>
+                        <input type="date" id="dob" name="dob" required>
+                    </div>
+                </div>
+
+                <!-- Gender Radio Buttons -->
+                <fieldset class="form-group radio-fieldset">
+                    <legend>Gender <span class="required">*</span></legend>
+                    <div class="radio-group">
+                        <label class="radio-label" for="gender-male">
+                            <input type="radio" id="gender-male" name="gender" value="Male" required>
+                            Male
+                        </label>
+                        <label class="radio-label" for="gender-female">
+                            <input type="radio" id="gender-female" name="gender" value="Female">
+                            Female
+                        </label>
+                        <label class="radio-label" for="gender-other">
+                            <input type="radio" id="gender-other" name="gender" value="Other">
+                            Other
+                        </label>
+                    </div>
+                </fieldset>
+
+                <!-- Course Dropdown -->
+                <div class="form-group">
+                    <label for="course">Select Course <span class="required">*</span></label>
+                    <select id="course" name="course" required>
+                        <option value="">-- Choose a Course --</option>
+                        <option value="Data Science">Data Science</option>
+                        <option value="Computer Science">Computer Science</option>
+                        <option value="Information Technology">Information Technology</option>
+                        <option value="Electronics">Electronics</option>
+                        <option value="Mechanical Engineering">Mechanical Engineering</option>
+                    </select>
+                </div>
+
+                <!-- Feedback Message Area -->
+                <div id="form-feedback" class="feedback" role="alert" aria-live="polite"></div>
+
+                <button type="submit" class="submit-btn">Register Student</button>
+            </form>
+        </section>
+
+        <!-- Registered Students Table -->
+        <section class="card table-card" aria-labelledby="table-heading">
+            <h2 id="table-heading">Enrolled Students Directory</h2>
+            <div class="table-responsive">
+                <table id="student-table">
+                    <thead>
+                        <tr>
+                            <th>Student Name</th>
+                            <th>Roll Number</th>
+                            <th>Course</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Aarti Sharma</td>
+                            <td>DS2026-001</td>
+                            <td>Data Science</td>
+                        </tr>
+                        <tr>
+                            <td>Rohan Verma</td>
+                            <td>CS2026-014</td>
+                            <td>Computer Science</td>
+                        </tr>
+                        <tr>
+                            <td>Sneha Patel</td>
+                            <td>IT2026-029</td>
+                            <td>Information Technology</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

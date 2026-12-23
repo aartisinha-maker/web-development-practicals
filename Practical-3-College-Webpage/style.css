@@ -1,0 +1,223 @@
+/* Practical 3: College Webpage Styles */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f5f3ef;
+    color: #1f2937;
+    line-height: 1.65;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* Header & Navigation */
+.site-header {
+    background-color: #1e293b;
+    color: #ffffff;
+    border-bottom: 4px solid #d97706;
+    padding: 18px 0;
+}
+
+.header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.college-name {
+    font-size: 1.55rem;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+}
+
+.nav-menu {
+    list-style: none;
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.nav-menu a {
+    display: inline-block;
+    color: #f8fafc;
+    text-decoration: none;
+    font-size: 0.98rem;
+    font-weight: 600;
+    padding: 8px 16px;
+    border-radius: 6px;
+    border: 1px solid transparent;
+    transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+}
+
+/* Hover Effects for Navigation Links */
+.nav-menu a:hover {
+    background-color: #d97706;
+    color: #ffffff;
+    border-color: #fbbf24;
+}
+
+/* Welcome Banner */
+.welcome-banner {
+    background: linear-gradient(135deg, #78350f, #b45309);
+    color: #ffffff;
+    text-align: center;
+    padding: 64px 16px;
+    margin-bottom: 40px;
+}
+
+.welcome-banner h2 {
+    font-size: 2.35rem;
+    font-weight: 800;
+    margin-bottom: 14px;
+}
+
+.welcome-banner p {
+    max-width: 720px;
+    margin: 0 auto 24px;
+    font-size: 1.1rem;
+    font-weight: 400;
+}
+
+.banner-btn {
+    display: inline-block;
+    background-color: #ffffff;
+    color: #78350f;
+    text-decoration: none;
+    padding: 12px 26px;
+    border-radius: 8px;
+    font-weight: 700;
+    border: 2px solid #ffffff;
+    transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.banner-btn:hover {
+    background-color: transparent;
+    color: #ffffff;
+}
+
+/* Sections */
+section {
+    margin-bottom: 42px;
+}
+
+.section-heading {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: #1e293b;
+    margin-bottom: 18px;
+    border-left: 5px solid #d97706;
+    padding-left: 14px;
+}
+
+.about-college {
+    background-color: #ffffff;
+    padding: 28px;
+    border-radius: 10px;
+    border: 1px solid #e5e7eb;
+}
+
+.about-college p {
+    font-size: 1.03rem;
+    color: #374151;
+}
+
+/* Three Course Boxes */
+.courses-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.course-box {
+    background-color: #ffffff;
+    border: 2px solid #e2e8f0;
+    border-top: 5px solid #d97706;
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+    transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.course-box:hover {
+    transform: translateY(-5px);
+    border-color: #d97706;
+}
+
+.course-badge {
+    display: inline-block;
+    background-color: #fef3c7;
+    color: #92400e;
+    font-size: 0.78rem;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 999px;
+    margin-bottom: 12px;
+}
+
+.course-box h3 {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #0f172a;
+    margin-bottom: 10px;
+}
+
+.course-box p {
+    font-size: 0.96rem;
+    color: #4b5563;
+}
+
+/* Contact Section */
+.contact-box {
+    background-color: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    padding: 24px;
+}
+
+.contact-box p {
+    margin-bottom: 8px;
+    font-size: 1rem;
+}
+
+.contact-box p:last-child {
+    margin-bottom: 0;
+}
+
+/* Footer */
+.site-footer {
+    background-color: #1e293b;
+    color: #cbd5e1;
+    text-align: center;
+    padding: 20px 16px;
+    font-size: 0.92rem;
+}
+
+/* Responsive Layout */
+@media (max-width: 860px) {
+    .courses-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .header-inner {
+        justify-content: center;
+        text-align: center;
+    }
+
+    .nav-menu {
+        justify-content: center;
+    }
+}

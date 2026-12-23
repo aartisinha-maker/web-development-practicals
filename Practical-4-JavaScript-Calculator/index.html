@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple JavaScript Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="calculator-wrapper">
+        <section class="calculator-card" aria-labelledby="calc-title">
+            <h1 id="calc-title">JavaScript Calculator</h1>
+            <p class="subtitle">Enter two numbers and choose an arithmetic operation.</p>
+
+            <div class="input-group">
+                <label for="num1">First Number</label>
+                <input type="text" id="num1" inputmode="decimal" placeholder="e.g., 25">
+            </div>
+
+            <div class="input-group">
+                <label for="num2">Second Number</label>
+                <input type="text" id="num2" inputmode="decimal" placeholder="e.g., 5">
+            </div>
+
+            <!-- Four Operation Buttons -->
+            <div class="operations-grid">
+                <button type="button" class="op-btn" data-op="add" aria-label="Addition">+ Add</button>
+                <button type="button" class="op-btn" data-op="subtract" aria-label="Subtraction">- Subtract</button>
+                <button type="button" class="op-btn" data-op="multiply" aria-label="Multiplication">* Multiply</button>
+                <button type="button" class="op-btn" data-op="divide" aria-label="Division">/ Divide</button>
+            </div>
+
+            <button type="button" id="clear-btn" class="clear-btn">Clear</button>
+
+            <!-- Result & Error Display -->
+            <div id="result-box" class="result-box" aria-live="polite">
+                Result will appear here.
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
